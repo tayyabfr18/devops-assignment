@@ -9,7 +9,7 @@ afterEach(() => {
 describe('Frontend App Tests', () => {
   it('displays the Get started heading', () => {
     render(<App />)
-    expect(screen.getByText('Get started')).toBeTruthy()
+    expect(screen.getByText('CI/CD Pipeline Deployment Successful!')).toBeTruthy()
   })
 
   it('increments the counter when clicked', () => {
